@@ -1,0 +1,96 @@
+Neighbourhoods,Dwelling_Type,completion,lat,lon
+Cedar Cottage,All,9.0,49.2463833,-123.0736849
+Cedar Cottage,Apartment,3.0,49.2463833,-123.0736849
+Cedar Cottage,Row,0.0,49.2463833,-123.0736849
+Cedar Cottage,Semi-Detached,4.0,49.2463833,-123.0736849
+Cedar Cottage,Single,2.0,49.2463833,-123.0736849
+Collingwood,All,105.0,49.25809097290039,-123.04418182373047
+Collingwood,Apartment,102.0,49.25809097290039,-123.04418182373047
+Collingwood,Row,0.0,49.25809097290039,-123.04418182373047
+Collingwood,Semi-Detached,2.0,49.25809097290039,-123.04418182373047
+Collingwood,Single,1.0,49.25809097290039,-123.04418182373047
+Downtown,All,0.0,49.278696,-123.119153
+Downtown,Apartment,0.0,49.278696,-123.119153
+Downtown,Row,0.0,49.278696,-123.119153
+Downtown,Semi-Detached,0.0,49.278696,-123.119153
+Downtown,Single,0.0,49.278696,-123.119153
+False Creek,All,0.0,49.268665,-123.110586
+False Creek,Apartment,0.0,49.268665,-123.110586
+False Creek,Row,0.0,49.268665,-123.110586
+False Creek,Semi-Detached,0.0,49.268665,-123.110586
+False Creek,Single,0.0,49.268665,-123.110586
+Fraser View/Killarny,All,16.0,49.2114308,-123.0626591
+Fraser View/Killarny,Apartment,4.0,49.2114308,-123.0626591
+Fraser View/Killarny,Row,0.0,49.2114308,-123.0626591
+Fraser View/Killarny,Semi-Detached,4.0,49.2114308,-123.0626591
+Fraser View/Killarny,Single,8.0,49.2114308,-123.0626591
+Hastings-Sunrise,All,140.0,49.2775935,-123.0439199
+Hastings-Sunrise,Apartment,129.0,49.2775935,-123.0439199
+Hastings-Sunrise,Row,0.0,49.2775935,-123.0439199
+Hastings-Sunrise,Semi-Detached,10.0,49.2775935,-123.0439199
+Hastings-Sunrise,Single,1.0,49.2775935,-123.0439199
+Kerrisale,All,1.0,49.2337984,-123.155269
+Kerrisale,Apartment,0.0,49.2337984,-123.155269
+Kerrisale,Row,0.0,49.2337984,-123.155269
+Kerrisale,Semi-Detached,0.0,49.2337984,-123.155269
+Kerrisale,Single,1.0,49.2337984,-123.155269
+Kitsilano,All,4.0,49.267726,-123.168479
+Kitsilano,Apartment,0.0,49.267726,-123.168479
+Kitsilano,Row,0.0,49.267726,-123.168479
+Kitsilano,Semi-Detached,2.0,49.267726,-123.168479
+Kitsilano,Single,2.0,49.267726,-123.168479
+Marpole,All,55.0,49.211767,-123.130277
+Marpole,Apartment,54.0,49.211767,-123.130277
+Marpole,Row,0.0,49.211767,-123.130277
+Marpole,Semi-Detached,0.0,49.211767,-123.130277
+Marpole,Single,1.0,49.211767,-123.130277
+Mount Pleasant,All,3.0,49.26257,-123.101071
+Mount Pleasant,Apartment,0.0,49.26257,-123.101071
+Mount Pleasant,Row,3.0,49.26257,-123.101071
+Mount Pleasant,Semi-Detached,0.0,49.26257,-123.101071
+Mount Pleasant,Single,0.0,49.26257,-123.101071
+Point Grey,All,2.0,49.263611,-123.199719
+Point Grey,Apartment,0.0,49.263611,-123.199719
+Point Grey,Row,0.0,49.263611,-123.199719
+Point Grey,Semi-Detached,2.0,49.263611,-123.199719
+Point Grey,Single,0.0,49.263611,-123.199719
+Renfrew,All,7.0,49.250381,-123.04074
+Renfrew,Apartment,1.0,49.250381,-123.04074
+Renfrew,Row,0.0,49.250381,-123.04074
+Renfrew,Semi-Detached,0.0,49.250381,-123.04074
+Renfrew,Single,6.0,49.250381,-123.04074
+Riley Park,All,0.0,49.241645,-123.101557
+Riley Park,Apartment,0.0,49.241645,-123.101557
+Riley Park,Row,0.0,49.241645,-123.101557
+Riley Park,Semi-Detached,0.0,49.241645,-123.101557
+Riley Park,Single,0.0,49.241645,-123.101557
+South Cambie,All,2.0,49.249091,-123.12138
+South Cambie,Apartment,0.0,49.249091,-123.12138
+South Cambie,Row,0.0,49.249091,-123.12138
+South Cambie,Semi-Detached,2.0,49.249091,-123.12138
+South Cambie,Single,0.0,49.249091,-123.12138
+South Granville,All,0.0,49.244768,-123.139248
+South Granville,Apartment,0.0,49.244768,-123.139248
+South Granville,Row,0.0,49.244768,-123.139248
+South Granville,Semi-Detached,0.0,49.244768,-123.139248
+South Granville,Single,0.0,49.244768,-123.139248
+Strathcona,All,0.0,49.28304672241211,-123.08951568603516
+Strathcona,Apartment,0.0,49.28304672241211,-123.08951568603516
+Strathcona,Row,0.0,49.28304672241211,-123.08951568603516
+Strathcona,Semi-Detached,0.0,49.28304672241211,-123.08951568603516
+Strathcona,Single,0.0,49.28304672241211,-123.08951568603516
+Sunset,All,18.0,49.217014,-123.090871
+Sunset,Apartment,4.0,49.217014,-123.090871
+Sunset,Row,0.0,49.217014,-123.090871
+Sunset,Semi-Detached,2.0,49.217014,-123.090871
+Sunset,Single,12.0,49.217014,-123.090871
+West End,All,0.0,49.289705,-123.138006
+West End,Apartment,0.0,49.289705,-123.138006
+West End,Row,0.0,49.289705,-123.138006
+West End,Semi-Detached,0.0,49.289705,-123.138006
+West End,Single,0.0,49.289705,-123.138006
+Westside,All,136.0,49.251395,-123.173137
+Westside,Apartment,121.0,49.251395,-123.173137
+Westside,Row,0.0,49.251395,-123.173137
+Westside,Semi-Detached,6.0,49.251395,-123.173137
+Westside,Single,9.0,49.251395,-123.173137
