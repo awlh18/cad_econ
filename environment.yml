@@ -1,0 +1,44 @@
+name: condo_tracker
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+
+  # Data processing & ETL
+  - pandas
+  - numpy
+  - pyarrow
+  - openpyxl
+  - requests
+
+  # Validation
+  - pandera
+
+  # Time series & forecasting (optional)
+  - statsmodels
+  - sktime
+  - prophet
+
+  # Machine learning / analysis
+  - scikit-learn
+  - xgboost
+  - shap
+
+  # Visualization
+  - matplotlib
+  - seaborn
+  - plotly
+
+  # Jupyter/IPython
+  - ipython
+  - ipykernel
+  - jupyter_client
+
+  # Utilities
+  - joblib
+
+  # Pip packages
+  - pip
+  - pip:
+      - pyvalet # Bank of Canada API connector
