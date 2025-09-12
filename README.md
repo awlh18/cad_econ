@@ -2,7 +2,7 @@
 
 ## About
 
-An interactive Tableau dashboard that provides key statistics about City of Vancouver's condo market alongside other indicators of the Canadian mortgage market, helping real estate market participants assess conditions and trends to make better decisions. 
+An interactive Tableau dashboard that provides key statistics about City of Vancouver's condo market alongside other indicators of the Canadian mortgage market, providing real estate market participants a holistic market view to support informed decisions. 
 
 Data are sourced from publically available data provided by the Bank of Canada (BoC) and the Canada Mortgage and Housing Corporation (CMHC).
 
